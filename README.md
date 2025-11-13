@@ -3,10 +3,12 @@
 Projeto desenvolvido para a disciplina de <b>Desenvolvimento de Sistemas Mobile</b> do curso de <b>Análise e Desenvolvimento de Sistemas</b>, da PUCRS.</br>
 Desenvolvido em <span style="color: cyan">Flutter</span> e consumindo dados do <span style="color: cyan">my-json-server</span>, esse projeto simula uma aplicação onde é possível:
 
-<li>Listar os álbuns de fotos a partir de um usuário selecionado
-<li>Filtrar por nome do usuário
-<li>Selecionar um álbum de fotos e mostrar todas as fotos desse álbum
-<li>Ampliar uma foto selecionada ao clicar em sua thumbnail
+<ul>
+    <li>Listar os álbuns de fotos a partir de um usuário selecionado
+    <li>Filtrar por nome do usuário
+    <li>Selecionar um álbum de fotos e mostrar todas as fotos desse álbum
+    <li>Ampliar uma foto selecionada ao clicar em sua thumbnail
+</ul>
 
 ## Como rodar o projeto
 
